@@ -8,7 +8,7 @@
 
 ---
 
-## The short version
+## Summary
 
 **The problem.** Northwind sells through four channels (Online, Retail Store, Marketplace, B2B Wholesale). Leadership has revenue dashboards but can't see where **profit** comes from, which customers drive it, or whether new customers stay.
 
