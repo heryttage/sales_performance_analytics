@@ -1,4 +1,4 @@
-# Data Dictionary — Sales Orders
+# Data Dictionary - Sales Orders
 
 One row = one order line for Northwind Outfitters.
 
@@ -24,8 +24,8 @@ One row = one order line for Northwind Outfitters.
 
 ## Derived analysis outputs
 
-- `data/rfm_segments.csv` — per-customer recency, frequency, monetary, R/F/M scores, and assigned segment.
-- `data/cohort_retention.csv` — acquisition-cohort retention matrix (% active by months since first order).
+- `data/rfm_segments.csv` - per-customer recency, frequency, monetary, R/F/M scores, and assigned segment.
+- `data/cohort_retention.csv` - acquisition-cohort retention matrix (% active by months since first order).
 
 ## Known raw-data issues (resolved in cleaning)
 
