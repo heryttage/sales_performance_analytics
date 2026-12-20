@@ -55,7 +55,7 @@ Other KPIs: average order $315, revenue per customer $1,040, 3.3 orders per cust
 
 ---
 
-## For technical readers
+## How it was built
 
 - **Stack:** Python (pandas, NumPy, Matplotlib), SQL (PostgreSQL, window functions), Power BI design.
 - **Data quality:** removed 25 duplicate orders, 30 rows with no revenue and 12 zero-unit orders. Fixed 8 impossible discounts (over 100%) with the median, labelled 214 missing regions "Unknown" and standardised channel text. Missing sales rep is expected for Online and Marketplace orders, so it was left empty.
